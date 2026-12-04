@@ -1,92 +1,54 @@
-## Description
-## The Project BrandMark created by Sunil V
-This project is a ReactJS application that replicates the front page of [Brandmark] with various sections including a carousel for quotes, content sections, and interactive elements. The application is designed to showcase how to integrate Bootstrap Carousel, display dynamic content, and style the page using CSS.
+# Forma Studio
+
+Forma Studio is a small, browser-based identity maker for new businesses. Explore a visual direction by changing a name, tone, logo mark, and colour palette, then take the first draft with you as an SVG.
 
 ## Features
 
-- Hero section with a background image and weather widget
-- Content sections with text and images
-- Carousel component with quotes
-- Latest customer creations section
-- Scrollable image section
-- Alternating content sections with text and images
-- Action buttons with related texts
-- Cross square layout for visual appeal
+- Live wordmark and business-card previews
+- Three visual tones and three original SVG marks
+- Four colour palettes, with a one-click copy action
+- Downloadable SVG logo
+- Responsive navigation and accessible FAQ
+- No account, backend, or design API required
 
-## Technologies Used
+The identity maker is intentionally a lightweight starting point. Its marks are assembled from a small set of original vector shapes; the project does not use AI or generate custom artwork.
 
-- ReactJS
-- Bootstrap
-- CSS
-- React-Bootstrap
+## Get started
 
-## Installation
-Make sure you have Node.js installed.
+Requires Node.js 20.19+ or 22.12+.
 
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/Sunil-V-Shetty/BrandMark.git 
-
-2.  Navigate to the project directory
-   cd your-repository
-
-3. Install dependencies
+```bash
+git clone https://github.com/Sunil-V-Shetty/Forma-Studio.git
+cd Forma-Studio
 npm install
+npm run dev
+```
 
-4.  Start the development server
-npm start
+Vite prints the local development URL. Create and preview a production build with:
 
-## Screenshots
+```bash
+npm run build
+npm run preview
+```
 
-Below are some snapshots of the application:
+## Project structure
 
-## Hero Section & Carousel Component
-![alt text](<Hero Section & Carousel Component.jpeg>)
+```text
+index.html             Vite entry document and page metadata
+src/
+  main.jsx             React application entry point
+  FormaStudio.jsx      Page content and interactive identity maker
+  formastudio.css      Responsive visual system and component styles
+  base.css             Global reset and keyboard focus styles
+public/
+  favicon.svg          Forma Studio icon
+vite.config.js         Vite and React configuration
+```
 
-## Content Sections
-![alt text](<Content Sections.jpeg>)
+## Technology
 
-## Latest Customer Creations
-![alt text](<Latest Customer Creations.jpeg>)
+- React 19
+- Vite 8
+- Plain CSS and inline SVG
 
-## Footer Section
-![alt text](<Footer Section.jpeg>)
-
-
-## File Structure -
-
-## public/ - Contains static assets such as images.
-## screenshots/ - Folder for screenshots of the application.
-## src/ - Contains the source code for the React application.
-## components/ - Contains React components including Header, WeatherWidget, Footer, and CarouselComponent.
-## styles.css - Main CSS file for global styles.
-## App.js - Main application component that renders all other components.
-## package.json - Lists project dependencies and scripts.
-
-## Contributing
-
-If you would like to contribute to this project:
-Fork the repository.
-Create a new branch for your feature or bug fix.
-Commit your changes and push them to your forked repository.
-Create a pull request to the main repository.
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments -
-
-[ReactJS](https://react.dev/)
-[Bootstrap](https://getbootstrap.com/)
-[React-Bootstrap](https://react-bootstrap.github.io/)
-
-## Contact -
-
-## GitHub: [Sunil-V-Shetty](https://github.com/Sunil-V-Shetty)
-## LinkedIn: [Sunil Shetty](https://www.linkedin.com/in/sunil-shetty-166395284)
-
-Runs the app in the development mode.\
-## Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-## Local:  http://localhost:3000
-## On Your Network:  http://192.168.43.250:3000
+Google Fonts load when a network connection is available; local system-font fallbacks are included.
